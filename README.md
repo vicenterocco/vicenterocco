@@ -16,10 +16,10 @@ Minha prática inclui React, TypeScript, JavaScript, HTML, CSS, PHP e MySQL. Uso
 
 | Projeto | Minha participação | Estágio |
 | --- | --- | --- |
-| **SoftMind** | Idealização e desenvolvimento completo da aplicação web de um TCC sobre hábitos de consumo. | Projeto acadêmico finalizado. |
-| **Cortex Organizacional** | Desenvolvimento e evolução de um sistema de organização de atendimentos para cliente real. | Em produção. |
-| **Cortex Clínico** | Concepção e desenvolvimento de produto para apoiar a organização da rotina clínica. | Em desenvolvimento. |
-| **eVent** | Idealização e desenvolvimento de produto para empresas e profissionais de eventos. | Em desenvolvimento; escopo e piloto em consolidação. |
+| **[SoftMind](https://vicenterocco.netlify.app/#/projetos/softmind)** | Idealização e desenvolvimento completo da aplicação web de um TCC sobre hábitos de consumo. | Projeto acadêmico finalizado. |
+| **[Cortex Organizacional](https://cortex-organizacional-hml.vercel.app/)** | Desenvolvimento e evolução de um sistema de organização de atendimentos para cliente real. | Em produção. |
+| **[Cortex Clínico](https://vicenterocco.netlify.app/#/projetos/cortex-clinico)** | Concepção e desenvolvimento de produto para apoiar a organização da rotina clínica. | Em desenvolvimento. |
+| **[eVent](https://vicenterocco.netlify.app/#/projetos/event)** | Idealização e desenvolvimento de produto para empresas e profissionais de eventos. | Em desenvolvimento; escopo e piloto em consolidação. |
 
 ### SoftMind
 
@@ -31,6 +31,8 @@ Fui responsável pela idealização e pelo desenvolvimento do site. O trabalho a
 
 Os projetos clínicos e organizacionais são apresentados sem dados reais dos usuários. Não há repositório público de código desses sistemas nesta apresentação.
 
+[Ver currículo e apresentação profissional](https://vicenterocco.netlify.app/#/curriculo)
+
 ## Formação complementar
 
 - Inteligência Artificial Aplicada — UFABC / INOVA UFABC, Programa Manuel Querino, em andamento.
@@ -41,4 +43,4 @@ Os projetos clínicos e organizacionais são apresentados sem dados reais dos us
 
 ## Contato
 
-[E-mail](mailto:roccovicente45@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vicente-rocco-05268a31a) · [WhatsApp](https://wa.me/5511978629451) · [Portifólio](https://vicenterocco.netlify.app/)
+[E-mail](mailto:roccovicente45@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vicente-rocco-05268a31a) · [WhatsApp](https://wa.me/5511978629451) · [Portfólio](https://vicenterocco.netlify.app/)
