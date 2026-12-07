@@ -41,4 +41,4 @@ Os projetos clínicos e organizacionais são apresentados sem dados reais dos us
 
 ## Contato
 
-[E-mail](mailto:roccovicente45@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vicente-rocco-05268a31a) · [WhatsApp](https://wa.me/5511978629451)
+[E-mail](mailto:roccovicente45@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vicente-rocco-05268a31a) · [WhatsApp](https://wa.me/5511978629451) · [Portifólio](https://vicenterocco.netlify.app/)
