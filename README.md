@@ -1,4 +1,8 @@
-# Vicente Rocco
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/portfolio-light.svg">
+  <img src="assets/portfolio-light.svg" alt="Vicente Rocco — Experiências web e sistemas" width="1000">
+</picture>
 
 **Desenvolvedor web — disponível para oportunidades e novos projetos.**
 
@@ -10,16 +14,22 @@ Concluí o ensino médio técnico com habilitação em Desenvolvimento de Sistem
 - Aplicações web para organizar informações e fluxos de trabalho.
 - Melhorias de interface, adaptação ao celular e evolução de projetos existentes.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tecnologias-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tecnologias-light.svg">
+  <img src="assets/tecnologias-light.svg" alt="React, TypeScript, JavaScript, HTML, CSS, PHP e MySQL" width="1000">
+</picture>
+
 Minha prática inclui React, TypeScript, JavaScript, HTML, CSS, PHP e MySQL. Uso ferramentas de IA no processo de pesquisa e desenvolvimento, com responsabilidade pelas decisões e pela entrega.
 
 ## Projetos selecionados
 
 | Projeto | Minha participação | Estágio |
 | --- | --- | --- |
-| **[SoftMind](https://vicenterocco.netlify.app/#/projetos/softmind)** | Idealização e desenvolvimento completo da aplicação web de um TCC sobre hábitos de consumo. | Projeto acadêmico finalizado. |
-| **[Cortex Organizacional](https://cortex-organizacional-hml.vercel.app/)** | Desenvolvimento e evolução de um sistema de organização de atendimentos para cliente real. | Em produção. |
-| **[Cortex Clínico](https://vicenterocco.netlify.app/#/projetos/cortex-clinico)** | Concepção e desenvolvimento de produto para apoiar a organização da rotina clínica. | Em desenvolvimento. |
-| **[eVent](https://vicenterocco.netlify.app/#/projetos/event)** | Idealização e desenvolvimento de produto para empresas e profissionais de eventos. | Em desenvolvimento; escopo e piloto em consolidação. |
+| **[SoftMind](https://vicenterocco.netlify.app/catalogo.html#softmind)** | Idealização e desenvolvimento completo da aplicação web de um TCC sobre hábitos de consumo. | Projeto acadêmico finalizado. |
+| **[Cortex Organizacional](https://vicenterocco.netlify.app/catalogo.html#cortex-organizacional)** | Desenvolvimento e evolução de um sistema de organização de atendimentos para cliente real. | Em produção. |
+| **[Cortex Clínico](https://vicenterocco.netlify.app/catalogo.html#cortex-clinico)** | Concepção e desenvolvimento de produto para apoiar a organização da rotina clínica. | Em desenvolvimento. |
+| **[eVent](https://vicenterocco.netlify.app/catalogo.html#event)** | Idealização e desenvolvimento de produto para empresas e profissionais de eventos. | Em desenvolvimento; escopo e piloto em consolidação. |
 
 ### SoftMind
 
@@ -31,7 +41,7 @@ Fui responsável pela idealização e pelo desenvolvimento do site. O trabalho a
 
 Os projetos clínicos e organizacionais são apresentados sem dados reais dos usuários. Não há repositório público de código desses sistemas nesta apresentação.
 
-[Ver currículo e apresentação profissional](https://vicenterocco.netlify.app/#/curriculo)
+[Sobre mim](https://vicenterocco.netlify.app/sobre.html) · [Formação e cursos](https://vicenterocco.netlify.app/cursos.html)
 
 ## Formação complementar
 
